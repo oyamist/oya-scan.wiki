@@ -26,5 +26,18 @@
 </td><td>
 <img src=https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-D9.png /> 
 </td></tr>
+
+<tr><td>
+<img src=https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-times.png /> 
+</td><td>
+<img src=https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-divide.png /> 
+</td><td>
+<img src=https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-plus.png /> 
+</td><td>
+<img src=https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-minus.png /> 
+</td><td>
+<img src=https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-enter.png /> 
+</td></tr>
+
 </table>
 
