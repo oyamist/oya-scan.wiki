@@ -1,16 +1,30 @@
 ### Digits
 
+<table>
+<tr><td>
 <img src=https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-D0.png /> 
+</td><td>
 <img src=https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-D1.png /> 
+</td><td>
 <img src=https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-D2.png /> 
+</td></tr>
  
 
+<tr><td>
 <img src=https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-D4.png /> 
+</td><td>
 <img src=https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-D5.png /> 
+</td><td>
 <img src=https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-D6.png /> 
+</td></tr>
 
 
+<tr><td>
 <img src=https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-D7.png /> 
+</td><td>
 <img src=https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-D8.png /> 
+</td><td>
 <img src=https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-D9.png /> 
+</td></tr>
+</table>
 
