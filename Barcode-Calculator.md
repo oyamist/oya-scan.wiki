@@ -1,14 +1,16 @@
 ### Digits
 
-<table width=50%>
-<tr><td colspan=2>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-clear.png"/> 
-</td><td colspan=2>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-all-clear.png"/> 
-</td></tr>
-</table>
-
 <table>
+<tr><td >
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-clear.png"/> 
+</td><td>
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-all-clear.png"/> 
+</td><td>
+    &nbsp;
+</td><td>
+    &nbsp;
+</td></tr>
+
 <tr><td>
 <img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-divide.png"/> 
 </td><td>
