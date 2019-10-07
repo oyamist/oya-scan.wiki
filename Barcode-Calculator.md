@@ -3,43 +3,43 @@
 <table>
 
 <tr><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-divide.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-divide.png"/> 
 </td><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-7.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-7.png"/> 
 </td><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-8.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-8.png"/> 
 </td><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-9.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-9.png"/> 
 </td></tr>
 
 <tr><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-times.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-times.png"/> 
 </td><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-4.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-4.png"/> 
 </td><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-5.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-5.png"/> 
 </td><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-6.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-6.png"/> 
 </td></tr>
 
 <tr><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-minus.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-minus.png"/> 
 </td><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-1.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-1.png"/> 
 </td><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-2.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-2.png"/> 
 </td><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-3.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-3.png"/> 
 </td></tr>
 
 <tr><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-plus.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-plus.png"/> 
 </td><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-0.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-0.png"/> 
 </td><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-point.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-point.png"/> 
 </td><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-equals.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-equals.png"/> 
 </td></tr>
 
 </table>
