@@ -1,7 +1,6 @@
 ### Digits
 
-<table>
-
+<table width=50%>
 <tr><td colspan=2>
 <img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-clear.png"/> 
 </td><td colspan=2>
