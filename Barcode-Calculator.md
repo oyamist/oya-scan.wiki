@@ -35,7 +35,7 @@
 <tr><td>
 <img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-plus.png"/> 
 </td><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-D0.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-0.png"/> 
 </td><td>
 <img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/barcode-point.png"/> 
 </td><td>
