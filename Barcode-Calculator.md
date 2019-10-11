@@ -2,9 +2,9 @@
 
 <table>
 <tr><td >
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-clear.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-undo.png"/> 
 </td><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-all-clear.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-clear.png"/> 
 </td><td>
     &nbsp;
 </td><td>
