@@ -1,4 +1,9 @@
-### Digits
+### Simple Four-Function Calculator
+Plug in a barcode reader and type:
+
+```
+./scripts/calc.js
+```
 
 <table>
 <tr><td >
