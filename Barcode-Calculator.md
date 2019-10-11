@@ -46,9 +46,9 @@ Plug in a barcode reader and type:
 <img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-plus.png"/> 
 </td></tr>
 
-<tr><td colspan=2>
+<tr><td >
 <img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-0.png"/> 
-</td><td>
+</td><td colspan=2>
 <img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-point.png"/> 
 </td><td>
 <img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-enter.png"/> 
