@@ -48,7 +48,7 @@
 </td><td>
 <img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-point.png"/> 
 </td><td>
-<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-equals.png"/> 
+<img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-enter.png"/> 
 </td></tr>
 
 
