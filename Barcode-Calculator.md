@@ -5,6 +5,7 @@ Plug in a barcode reader and type:
 ./scripts/calc.js
 ```
 
+
 <table>
 <tr><td >
 <img src="https://raw.githubusercontent.com/oyamist/oya-scan/master/src/assets/calc-clear.png"/> 
